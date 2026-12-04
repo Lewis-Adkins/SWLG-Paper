@@ -1,14 +1,31 @@
 \section{Results}
 \label{sec:results}
-Figure \ref{fig:rq1_box_mae_nophases} shows the distribution of MAE values on a box-and-whisker plot for each 
-bootstrap dataset. Each model has a set of estimates for both $t+6$ and $t+12$.  The solid bold vertical line indicates the 
-median MAE for $t+6$ and the dashed line is for $t+12$. These serve as our benchmarks for our other models to beat. Depending on the metric,
-a value larger or smaller could indicate an improvement. At the bottom of the plot is an arrow that points in the direction of improvement. For 
-MAE, a smaller value is desirable.
-\input{figs/results/rq1/rq1_box_mae_nophases.tex}
-We can then analyze our results for all metrics in Figure \ref{fig:rq1_box_nophases} for results using no phases, and Figure \ref{fig:rq1_box_phases} for phases.
-\input{figs/results/rq1/rq1_box_nophases.tex}
+Our results for all metrics in Figure \ref{fig:rq1_box_nophases} shows  no phases, and Figure \ref{fig:rq1_box_phases} for phases. Becasue Posner was a huge outlier, we discuss their results in a seperate section.
+results are split into categories of time leads and whether  labeled phases were considered.    
+
+More complex models tended to achieve improved  continuous variable metric median scores compared to persistence.  
+This is apparent most when forecasting 60 minutes out which, indicating that 
+prediction power in persistence drops off faster than non persistent models. The largest metric difference has persistence scoring a prediction efficiency median of $\tilde{\text{PE}}_{6,\text{p}} = \tilde{\text{PE}}_{6,\text{np}} =  .48$ for 30 minutes and a $\tilde{\text{PE}}_{12, \text{p}} = \tilde{\text{PE}}_{12, \text{np}} =  -.23$ for 60 minutes for both phases and no phases.
+All other models, with Posner excluded, saw an average increase $\tilde{\text{PE}}_{6 ,\text{p}} = +22.9\%$ and $\tilde{\text{PE}}_{12, \text{p}} = +149.3\%$. With no phases, the imporvements further increased to $\tilde{\text{PE}}_{6,\text{np}} = +30.2\%$ and $\tilde{\text{PE}}_{12,\text{np}} = +168.8\%$. The persistent prediction efficiency had 
+a range of $\mathbf{R}(\text{PE}_\text{6,p}) = \mathbf{R}(\text{PE}_\text{6,np}) = 0.70$ and $\mathbf{R}(\text{PE}_\text{12,p}) = \mathbf{R}(\text{PE}_\text{12,np}) = 0.70$ . All other models, excluding posner, reduced their range except for the RNN which increased it on average by $18.9\%$ across all categories   
+
+Median lag in machine learning models was reduced on average by $-52.2\%$  across all time leads and phases categories. One exceptino was the RoPE
+model performing worse when prediting 30 minutes out with no phases, $+5.5\%$. Linear regression lags severely increased with $\text{Lag}_{6,\text{p}} = \text{Lag}_{6,\text{np}} = +140.0\%, \text{Lag}_{12, \text{p}} = \text{Lag}_{12, \text{np}} = +75.0\%$. 
+All models lag ranges increased, with a max average of $\mathbf{R}(\text{Lag}_{6,\text{p}} )= 785\%$ even when excluding Posner.
+
+For all models across all categories we find moderate reduction of median MAE. Persistence achieved a $\tilde{\text{MAE}}_{6,np} = \tilde{\text{MAE}}_{6,p} = 0.52$ 
+and $\tilde{\text{MAE}}_{12,np} = \tilde{\text{MAE}}_{12,p} = 0.88$. on average this was decreased by $11.7\%$ for all models. the ranges were also reduced on average about $23.3\%$, where persistence had
+ranges $\mathbf{R}(\text{MAE}_\text{6,p}) = \mathbf{R}(\text{MAE}_\text{6,np}) = 0.54$ and $\mathbf{R}(\text{MAE}_\text{12,p}) = \mathbf{R}(\text{MAE}_\text{12,np}) = 0.60$.
+
+For binary classification metrics, we see little to no improvents in prediction skills. Persistence median scores for $\text{HSS}_2$, and $\text{TSS}$ only differed by $0\%$ to $3\%$ across all categories.
+The range of persistence $\text{HSS}_2$, and TSS was $.03$ for all categries. the max difference in range was $100\%$ however that only amounts to $.06$ in skill score.
+F1 scores from persistence does have a larger average range across all categories  $0.36$. The only general pattern observed was  models improving average difference in $F1$  scores ranges by roughly $25.0\%$
+when predicting from 30 minutes out to 60 minutes out. Moderate imporvmenet in $F1$ median score was at most $19.4$ but by linear regression.
+
+\input{figs/results/rq1/rq1_box_nophases.tex}   
+
 \input{figs/results/rq1/rq1_box_phases.tex}
+
 A common feature across all metrics is the Posner model underperforming in forecasting SEPs. \citeA{torres2025machine} demonstrate the same disparity 
 for the MAE values. The min and max values on the Posner plots are much further apart than those of all other models which indicates an
 unreliability in the model. Posner was explained to have overpredicted SEP events causing a lower lag value \cite{torres2025machine}, but over multiple bootstrap runs, 

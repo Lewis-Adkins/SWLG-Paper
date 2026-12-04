@@ -14,15 +14,11 @@ With the recent development of self-attention architectures, transformers, \cite
 
 We analyze   time series  SEP data (5-minute cadence) recorded by the Solar and Heliospheric Observatory Comprehensive Suprathermal and Energetic Particle Analyzer--Electron Proton Helium Instrument
 (SOHO-COSTEP-EPHIN) located at Lagrange Point 1 (L1). We compare transformer models to a collection of SEP forecasting models of all types under a battery of assessments. These include multilayer perceptron neural network (NN) and recurrent neural network (RNN) models \cite{torres2025machine}, a physics model using an electron increase parameter matrix \cite{posner2007forecasting}, and simple statistical and empirical models, persistence and linear regression.  
-Our tests include a fixed 2-hour time window of particle fluxes as an input to predict a single proton flux value at either $30$ minutes or $60$ minutes ahead. Additionally, 
-expanding the input time window, increasing forecasting time, and parameter sizes of our models will give us a holistic diagnosis of the performances
-between the models.
+Our tests include a fixed 2-hour time window of particle fluxes as an input to predict a single proton flux value at either $30$ minutes or $60$ minutes ahead.
 
 Across  all forecasting models types, each model reads in solar storm parameters, measures resulting metrics, and performs analysis that is different than the next. No two model studies
-analysis is the same. Some studies do not include a naive persistence model to compare against. This study also hopes to establish standards of metric acquisition and scoring
-to properly compare forecasting models to each other similar to the time series transformer field. 
+analysis is the same. Some studies do not include a naive persistence model to compare against. 
 
-Section \ref{sec:relatedwork} will discuss related work on transformer applications.
 Section \ref{sec:approach}  will report which transformer models we developed and why,  and reintroduce previously mentioned models more in depth. A summary of selected metrics will be provided to compare forecasting accuracy. Finally, we provide an outline of our battery assessment in detail.
 Section \ref{sec:experimentalevaluation} will show our evaluation of the model performances for each test with analysis.
 Section \ref{sec:conclusion} will summarize and discuss future work, potential improvements and limitations.

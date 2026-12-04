@@ -416,16 +416,6 @@ INPUT .\text\results.tex
 INPUT .\text\results.tex
 INPUT .\text\results.tex
 INPUT text\results.tex
-INPUT .\figs\results\rq1\rq1_box_mae_nophases.tex
-INPUT .\figs\results\rq1\rq1_box_mae_nophases.tex
-INPUT figs\results\rq1\rq1_box_mae_nophases.tex
-INPUT .\figs\results\rq1\rq1_box_mae_nophases.png
-INPUT .\figs\results\rq1\rq1_box_mae_nophases.png
-INPUT .\figs\results\rq1\rq1_box_mae_nophases.png
-INPUT .\figs\results\rq1\rq1_box_mae_nophases.png
-INPUT .\figs\results\rq1\rq1_box_mae_nophases.png
-INPUT .\figs\results\rq1\rq1_box_mae_nophases.png
-INPUT .\figs\results\rq1\rq1_box_mae_nophases.png
 INPUT .\figs\results\rq1\rq1_box_nophases.tex
 INPUT .\figs\results\rq1\rq1_box_nophases.tex
 INPUT figs\results\rq1\rq1_box_nophases.tex
