@@ -1,12 +1,6 @@
 \section{Conclusion}
 \label{sec:conclusion}
-Our goal was to build a series of time series transformers to improve the forecasting of SEPs. We built three time series transformers to compete with previous models.
-We compared our metrics to those of previous models and found little change relative not only to the physics and empirical models,
-but also to the persistence model. MSE, MAE, F1, PE, $\text{HSS}_2$, and TSS were shown to be reliably better for the persistence model, even though all other models had better raw bootstrap mean scores across.
-The other models were able to reduce the lag time between predicted and true protons.
-
-The positional encodings within the transformer models also made no difference, indicating a low correlation with effective SEP forecasting. Improvements can be made by scaling the complexity of our models while also adding more context
-to the input window through a length generalization study.
+This study evaluated the performance of multiple machine-learning forecasting approaches against a persistence baseline for predicting high-energy solar proton flux at 30-minute and 60-minute horizons. Although transformer-based models demonstrated lower average prediction errors, these improvements did not consistently establish statistically significant superiority over persistence. For example, the sinusoidal transformer achieved a mean absolute error of 0.48 (SE = 0.14) compared with 0.58 (SE = 0.19) for persistence at 30 minutes, representing an approximately 17\% reduction in mean error. At 60 minutes, the corresponding values were 0.81 (SE = 0.25) and 0.98 (SE = 0.31), respectively. However, improvements in mean error were not statistically significant under the reported one-sided tests at the 0.05 threshold. These findings suggest that although more complex models may offer numerical improvements in forecasting accuracy, increased architectural complexity does not necessarily translate into demonstrably better performance under the conditions examined. Future research should investigate whether changes in model capacity, observational inputs, or training configurations produce improvements that are sufficiently consistent to justify their additional computational 
 
 \subsection{Future Work}
 The machine learning models trained in this work are relatively simple. The results produced give us an initial reading
