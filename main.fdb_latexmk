@@ -1,13 +1,13 @@
 # Fdb version 4
-["bibtex main"] 1796418780.7323 "main.aux" "main.bbl" "main" 1796419465.66496 0
+["bibtex main"] 1796418780.7323 "main.aux" "main.bbl" "main" 1796784758.00764 0
   "./references.bib" 1795817480 35640 e15bba4c448e9abfb6a6c56ee28f396d ""
   "C:/Users/Lewis/AppData/Local/Programs/MiKTeX/bibtex/bst/apacite/apacite.bst" 1374952728 146156 9d7b79dbf9d91133318126032cff8c27 ""
-  "main.aux" 1796419465 19039 01583e42cd735d504a0517dbf907043e "pdflatex"
+  "main.aux" 1796784757 19039 01583e42cd735d504a0517dbf907043e "pdflatex"
   (generated)
   "main.bbl"
   "main.blg"
   (rewritten before read)
-["pdflatex"] 1796419461.81535 "c:/Users/Lewis/Documents/SWLG-Paper/main.tex" "main.pdf" "main" 1796419465.66562 0
+["pdflatex"] 1796784753.17277 "c:/Users/Lewis/Documents/SWLG-Paper/main.tex" "main.pdf" "main" 1796784758.00832 0
   "C:/Users/Lewis/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1795793347 80909 eab91d9745dd2edfd62a31d53cd5fe15 ""
   "C:/Users/Lewis/AppData/Local/MiKTeX/fonts/tfm/public/rsfs/rsfs10.tfm" 1793386577 688 37338d6ab346c2f1466b29e195316aa4 ""
   "C:/Users/Lewis/AppData/Local/MiKTeX/fonts/tfm/public/rsfs/rsfs5.tfm" 1793386578 684 3a51bd4fd9600428d5264cf25f04bb9a ""
@@ -212,21 +212,21 @@
   "figs/evaluation/evaluation_of_sep_time_intensity_profile_prediction/resampled_time_series_block_bootstrapping/levenes_test.tex" 1795794819 718 ca87ffa3d4f961f36800a72d6904b5b6 ""
   "figs/evaluation/evaluation_of_sep_time_intensity_profile_prediction/resampled_time_series_block_bootstrapping/mean_bootstrap_estimate.tex" 1793386546 90 5e9458bae401ce140502dd3ed9076d43 ""
   "figs/evaluation/evaluation_of_sep_time_intensity_profile_prediction/resampled_time_series_block_bootstrapping/sample_bootstrap_estimates_variance.tex" 1793457096 106 cdfad90ba9c6a89538db8c4eea3dd9c7 ""
-  "figs/evaluation/evaluation_of_sep_time_intensity_profile_prediction/resampled_time_series_block_bootstrapping/sin_metrics_t6_phases.png" 1796394065 98609 7f661bc92bb866ff69b5446f19151bb3 ""
+  "figs/evaluation/evaluation_of_sep_time_intensity_profile_prediction/resampled_time_series_block_bootstrapping/sin_metrics_t6_phases.png" 1796784745 72607 d39d5d8817d5360edd7c09a8e57fad4b ""
   "figs/evaluation/evaluation_of_sep_time_intensity_profile_prediction/resampled_time_series_block_bootstrapping/sin_metrics_t6_phases_figure.tex" 1795794921 988 021c794bc337aff9b3f0bc231d657218 ""
   "figs/evaluation/evaluation_of_sep_time_intensity_profile_prediction/resampled_time_series_block_bootstrapping/welch-t_hyp_test.tex" 1795794926 621 28d0f05d95c023ae0638e7e16f07cc9f ""
   "figs/evaluation/evaluation_of_sep_time_intensity_profile_prediction/resampled_time_series_block_bootstrapping/welch_t_test.tex" 1795744878 193 7105c7d9aa549b4286231c87b58284ca ""
-  "figs/results/rq1/rq1_box_nophases.png" 1796394067 328401 bfb33bb2c255320903fda025267e9e4e ""
+  "figs/results/rq1/rq1_box_nophases.png" 1796784748 477829 03a7c4a9e5583c11b1bc75f8931a678d ""
   "figs/results/rq1/rq1_box_nophases.tex" 1795794921 720 cabf0af9d7571ae9f5280634ae246085 ""
-  "figs/results/rq1/rq1_box_phases.png" 1796394066 326293 e2053f549ca694495919e3c62258c331 ""
+  "figs/results/rq1/rq1_box_phases.png" 1796784747 495434 6c339f22cdfec76c3aa7a16dc68a76b7 ""
   "figs/results/rq1/rq1_box_phases.tex" 1795794921 713 2c805843a8e054af9fbd4cef13ad296c ""
   "figs/results/rq1/rq1_box_table.tex" 1795794921 7364 6a1c623f16e13d5a94917fe0e54559bb ""
-  "figs/results/rq1/rq1_levene.png" 1796394069 340016 85d8662ebd554382c2c779b273cfcad6 ""
+  "figs/results/rq1/rq1_levene.png" 1796784749 251269 635f0f113fb3604cf39ff1bb0c6dd022 ""
   "figs/results/rq1/rq1_levene_nophases.tex" 1795792076 307 5d21a964d1059e0c10e129146016e9db ""
-  "figs/results/rq1/rq1_welch.png" 1796394068 338399 a96a73805033ebad57c91588c824d8bc ""
+  "figs/results/rq1/rq1_welch.png" 1796784749 288396 65f108d15fd5c2d0e75c067ab9990cb9 ""
   "figs/results/rq1/rq1_welch_nophases.tex" 1795792076 307 25979b6d0af75b809c1c43a4c522774d ""
   "figs/results/train_time_table.tex" 1795754650 1179 0f7133267c0c62539ddd844c2d26ec17 ""
-  "main.aux" 1796419465 19039 01583e42cd735d504a0517dbf907043e "pdflatex"
+  "main.aux" 1796784757 19039 01583e42cd735d504a0517dbf907043e "pdflatex"
   "main.bbl" 1796418780 39444 4fff02477516a0a83b6f34e5a35c991f "bibtex main"
   "main.tex" 1796403062 1626 8136f0c240f1b374b8bd09929efb7c0d ""
   "text/abstract.tex" 1796419266 1621 67c3a5898a174bdcddb9d7381aceddcd ""

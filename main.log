@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.3.30)  4 DEC 2026 16:24
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.3.30)  8 DEC 2026 21:52
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -673,11 +673,11 @@ Underfull \hbox (badness 10000) in paragraph at lines 4--4
  []
 
 ) (figs/evaluation/evaluation_of_sep_time_intensity_profile_prediction/resampled_time_series_block_bootstrapping/welch_t_test.tex [19 <./figs/evaluation/evaluation_of_sep_time_intensity_profile_prediction/resampled_time_series_block_bootstrapping/sin_metrics_t6_phases.png>]) (figs/evaluation/evaluation_of_sep_time_intensity_profile_prediction/resampled_time_series_block_bootstrapping/welch-t_hyp_test.tex) (figs/evaluation/evaluation_of_sep_time_intensity_profile_prediction/resampled_time_series_block_bootstrapping/levenes_test.tex)) [20] (text/results.tex (figs/results/rq1/rq1_box_nophases.tex
-<figs/results/rq1/rq1_box_nophases.png, id=101, 468.3096pt x 635.0124pt>
+<figs/results/rq1/rq1_box_nophases.png, id=101, 468.5505pt x 635.0124pt>
 File: figs/results/rq1/rq1_box_nophases.png Graphic file (type png)
 <use figs/results/rq1/rq1_box_nophases.png>
 Package pdftex.def Info: figs/results/rq1/rq1_box_nophases.png  used on input line 3.
-(pdftex.def)             Requested size: 397.50766pt x 539.00731pt.
+(pdftex.def)             Requested size: 397.49767pt x 538.71663pt.
 
 Underfull \hbox (badness 10000) in paragraph at lines 4--4
 []\OT1/cmr/bx/n/9 Figure  6. \OT1/cmr/m/n/9 Boot-strap dis-tri-bu-tions of (a) MAE, (b) PE, (c) lag, (d) F1, (e) HSS$[]$, and (f)
@@ -686,17 +686,17 @@ Underfull \hbox (badness 10000) in paragraph at lines 4--4
 [21
 
 ]) [22]
-Overfull \vbox (2.25981pt too high) has occurred while \output is active []
+Overfull \vbox (1.96913pt too high) has occurred while \output is active []
 
 
-Overfull \vbox (2.25981pt too high) has occurred while \output is active []
+Overfull \vbox (1.96913pt too high) has occurred while \output is active []
 
  [23 <./figs/results/rq1/rq1_box_nophases.png>] (figs/results/rq1/rq1_box_phases.tex
-<figs/results/rq1/rq1_box_phases.png, id=112, 468.3096pt x 635.0124pt>
+<figs/results/rq1/rq1_box_phases.png, id=112, 468.5505pt x 635.0124pt>
 File: figs/results/rq1/rq1_box_phases.png Graphic file (type png)
 <use figs/results/rq1/rq1_box_phases.png>
 Package pdftex.def Info: figs/results/rq1/rq1_box_phases.png  used on input line 3.
-(pdftex.def)             Requested size: 397.50766pt x 539.00731pt.
+(pdftex.def)             Requested size: 397.49767pt x 538.71663pt.
 
 Underfull \hbox (badness 10000) in paragraph at lines 4--4
 []\OT1/cmr/bx/n/9 Figure  7. \OT1/cmr/m/n/9 Boot-strap dis-tri-bu-tions of (a) MAE, (b) PE, (c) lag, (d) F1, (e) HSS$[]$, and (f)
@@ -708,10 +708,10 @@ Underfull \hbox (badness 7433) in paragraph at lines 4--4
  []
 
 )
-Overfull \vbox (2.25981pt too high) has occurred while \output is active []
+Overfull \vbox (1.96913pt too high) has occurred while \output is active []
 
 
-Overfull \vbox (2.25981pt too high) has occurred while \output is active []
+Overfull \vbox (1.96913pt too high) has occurred while \output is active []
 
  [24 <./figs/results/rq1/rq1_box_phases.png>] (figs/results/rq1/rq1_box_table.tex
 Underfull \hbox (badness 10000) in paragraph at lines 5--5
@@ -724,22 +724,22 @@ Underfull \hbox (badness 10000) in paragraph at lines 5--5
  []
 
 ) [25] (figs/results/rq1/rq1_welch_nophases.tex
-<figs/results/rq1/rq1_welch.png, id=121, 461.3235pt x 384.9582pt>
+<figs/results/rq1/rq1_welch.png, id=121, 461.3235pt x 414.8298pt>
 File: figs/results/rq1/rq1_welch.png Graphic file (type png)
 <use figs/results/rq1/rq1_welch.png>
 Package pdftex.def Info: figs/results/rq1/rq1_welch.png  used on input line 3.
-(pdftex.def)             Requested size: 397.48499pt x 331.69199pt.
+(pdftex.def)             Requested size: 397.48499pt x 357.43028pt.
 
 Underfull \hbox (badness 10000) in paragraph at lines 4--4
 []\OT1/cmr/bx/n/9 Figure  8. \OT1/cmr/m/n/9 One-sided $\OML/cmm/m/it/9 p$\OT1/cmr/m/n/9 -values from Welch's $\OML/cmm/m/it/9 t$\OT1/cmr/m/n/9 -test against per-sis-tence: No-Phases (a, b) and
  []
 
 [26]) (figs/results/rq1/rq1_levene_nophases.tex
-<figs/results/rq1/rq1_levene.png, id=125, 466.6233pt x 384.9582pt>
+<figs/results/rq1/rq1_levene.png, id=125, 466.3824pt x 414.8298pt>
 File: figs/results/rq1/rq1_levene.png Graphic file (type png)
 <use figs/results/rq1/rq1_levene.png>
 Package pdftex.def Info: figs/results/rq1/rq1_levene.png  used on input line 3.
-(pdftex.def)             Requested size: 397.48499pt x 327.9385pt.
+(pdftex.def)             Requested size: 397.48499pt x 353.55013pt.
 
 Underfull \hbox (badness 10000) in paragraph at lines 4--4
 []\OT1/cmr/bx/n/9 Figure  9. \OT1/cmr/m/n/9 One-sided $\OML/cmm/m/it/9 p$\OT1/cmr/m/n/9 -values from Lev-ene's test against per-sis-tence: No-Phases (a, b) and
@@ -782,7 +782,7 @@ Here is how much of TeX's memory you used:
  1147 hyphenation exceptions out of 8191
  88i,15n,94p,1381b,876s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/Lewis/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx10.pfb><C:/Users/Lewis/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx12.pfb><C:/Users/Lewis/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx7.pfb><C:/Users/Lewis/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx9.pfb><C:/Users/Lewis/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbxti10.pfb><C:/Users/Lewis/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Users/Lewis/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/Lewis/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi5.pfb><C:/Users/Lewis/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi6.pfb><C:/Users/Lewis/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi7.pfb><C:/Users/Lewis/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi9.pfb><C:/Users/Lewis/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/Lewis/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr5.pfb><C:/Users/Lewis/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr6.pfb><C:/Users/Lewis/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr7.pfb><C:/Users/Lewis/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/Lewis/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr9.pfb><C:/Users/Lewis/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/Lewis/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy5.pfb><C:/Users/Lewis/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy7.pfb><C:/Users/Lewis/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy9.pfb><C:/Users/Lewis/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti10.pfb><C:/Users/Lewis/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti9.pfb><C:/Users/Lewis/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmtt10.pfb><C:/Users/Lewis/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
-Output written on main.pdf (37 pages, 2512092 bytes).
+Output written on main.pdf (37 pages, 2592311 bytes).
 PDF statistics:
  268 PDF objects out of 1000 (max. 8388607)
  0 named destinations out of 1000 (max. 500000)
